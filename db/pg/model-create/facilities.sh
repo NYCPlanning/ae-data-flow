@@ -13,6 +13,9 @@ pg_dump --host=$TARGET_DATABASE_HOST  \
     -d $TARGET_DATABASE_NAME \
     -s \
     --no-owner \
+    -t agency \
+    -t managing_code \
+    -t data_source \
     -t facility_operator \
     -t facility_domain \
     -t facility_group \
