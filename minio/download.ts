@@ -24,9 +24,7 @@ import "dotenv/config";
         | "datasets/dcp_nta_2020/24B"
         | "datasets/dcp_census_tracts_2010/23B"
         | "datasets/dcp_census_tracts_2020/25D"
-        | "db-facilities/publish/25v2"
-        | "db-facilities/build/nightly_qa"
-        | "db-facilities/build/dm-facdb-mock-sgr"
+        | "db-facilities/draft/27v1/6"
         | "db-kpdb/publish/latest/cpp_housing_growth";
       }
       | {
@@ -163,7 +161,7 @@ import "dotenv/config";
       fileName: "facilities",
       fileExtension: "csv",
       bucketName: "edm-publishing",
-      bucketSubPath: "db-facilities/build/dm-facdb-mock-sgr",
+      bucketSubPath: "db-facilities/draft/27v1/6",
       build: "facilities",
     },
     {
@@ -184,7 +182,7 @@ import "dotenv/config";
       fileName: "source_data_versions",
       fileExtension: "csv",
       bucketName: "edm-publishing",
-      bucketSubPath: "db-facilities/build/dm-facdb-mock-sgr",
+      bucketSubPath: "db-facilities/draft/27v1/6",
       build: "data-sources",
     },
   ];
