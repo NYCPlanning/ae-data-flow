@@ -29,3 +29,6 @@ data/download/*
 
 data/convert/*
 !data/convert/.gitkeep
+
+# IDE files
+.vscode/*
