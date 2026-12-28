@@ -1,4 +1,6 @@
 DROP TABLE IF EXISTS
+	agency,
+	managing_code,
   	data_source,
   	facility_operator,
 	facility_type,
